@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/trypillia/.github/main/profile/assets/banner.png" alt="Trypillia object-oriented dynamic programming language with C-style syntax and C++ VM" width="100%">
+</p>
+
 ## About Us
 
 Trypillia is a dedicated initiative focused on the development of a high-performance, dynamically typed programming language with an object-oriented design. We are committed to creating a robust, open-source ecosystem that empowers developers with clean C-style syntax, native C++ performance, and seamless IDE integration.
